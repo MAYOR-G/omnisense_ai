@@ -20,7 +20,7 @@ app = FastAPI(
 # 1. Mount Static Files (CSS/JS)
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
-# 2. Serve the Frontend (Root URL)
+# 2. Serve the Frontend 
 @app.get("/")
 async def read_index():
     return FileResponse('static/index.html')
